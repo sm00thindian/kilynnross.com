@@ -7,7 +7,7 @@
   --display:"Syne","Work Sans",system-ui,sans-serif;--sans:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{scroll-behavior:smooth;scroll-padding-top:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 1.04rem/1.75 var(--sans);-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--cream);text-underline-offset:3px}
@@ -166,3 +166,6 @@ ul.si-row .si-lead{font-family:var(--sans);color:var(--muted)}
 .song-note-date{font:500 .78rem/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:.4rem 0 1rem}
 .song-note-body p{margin:0 0 1rem}
 .draft-badge{display:inline-block;vertical-align:middle;font:500 .7rem/1 var(--sans);letter-spacing:.2em;color:var(--btntext);background:var(--ochre);border-radius:999px;padding:.35rem .7rem;margin-left:.4rem}
+
+/* Anchor targets: keep the heading below the sticky nav (nav is 59.6px tall on phones, 47.4px on desktop) */
+#echoes,#listen,#threads,#notes,#about,#shows{scroll-margin-top:60px}
