@@ -1,0 +1,15 @@
+{%- comment -%}
+  Email signup form (Buttondown). Usage: include signup.html with an id parameter (must be unique per instance on the page).
+  Plain HTML POST to Buttondown's embed-subscribe endpoint. Field name "email"; hidden "embed=1" is required by that endpoint.
+  The username comes from buttondown_username in _config.yml (single place). No API key, no Buttondown script.
+{%- endcomment -%}
+<form class="signup" id="signup-{{ include.id }}" action="https://buttondown.com/api/emails/embed-subscribe/{{ site.buttondown_username }}" method="post" target="_blank" data-username="{{ site.buttondown_username }}" novalidate>
+  <label class="signup-label" for="signup-email-{{ include.id }}">Email address</label>
+  <div class="signup-row">
+    <input class="signup-input" id="signup-email-{{ include.id }}" type="email" name="email" autocomplete="email" inputmode="email" required aria-describedby="signup-note-{{ include.id }} signup-msg-{{ include.id }}">
+    <input type="hidden" name="embed" value="1">
+    <button class="btn signup-btn" type="submit">Send me the next one</button>
+  </div>
+  <p class="signup-note small" id="signup-note-{{ include.id }}">Only song notes. Unsubscribe any time.</p>
+  <p class="signup-msg" id="signup-msg-{{ include.id }}" role="status" aria-live="polite" hidden></p>
+</form>
