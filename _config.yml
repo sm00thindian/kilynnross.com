@@ -14,7 +14,7 @@ future: true
 # PLACEHOLDER: replace BUTTONDOWN_USERNAME_PLACEHOLDER with the real username.
 # While it is still the placeholder, the forms show an error and send nothing.
 # ---------------------------------------------------------------------------
-buttondown_username: BUTTONDOWN_USERNAME_PLACEHOLDER
+buttondown_username: kilynnross
 
 # Notes: every file in _notes/ is one entry. Entries are rendered on the home page, newest first (see index.html).
 collections:
