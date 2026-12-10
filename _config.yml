@@ -1,0 +1,22 @@
+# Jekyll config (GitHub Pages builds this automatically; no build step to run).
+# Added Dec 2026 so Notes entries can be added as one file in _notes/.
+
+timezone: America/Chicago
+
+# Show a note as soon as it is pushed, even if its date is "today" in a later time zone than the Pages build server (UTC).
+future: true
+
+# ---------------------------------------------------------------------------
+# EMAIL SIGNUP: the ONLY setting needed. No API key. No secrets in this repo.
+# Put your Buttondown username here (the part after buttondown.com/ ; find it in
+# Buttondown > Settings > Embedding). Used in one place: _includes/signup.html builds
+#   https://buttondown.com/api/emails/embed-subscribe/<username>
+# PLACEHOLDER: replace BUTTONDOWN_USERNAME_PLACEHOLDER with the real username.
+# While it is still the placeholder, the forms show an error and send nothing.
+# ---------------------------------------------------------------------------
+buttondown_username: kilynnross
+
+# Notes: every file in _notes/ is one entry. Entries are rendered on the home page, newest first (see index.html).
+collections:
+  notes:
+    output: false
